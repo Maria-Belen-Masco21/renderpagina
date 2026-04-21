@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section id="contacto">
+    <div class="container">
+        <div class="contact-modern" data-aos="fade-up">
+            <div class="info-contact">
+                <h3>¿Listo para <span style="color:#dc2626">crear algo increíble?</span></h3>
+                <p>Estoy buscando oportunidades como desarrollador junior, pasantías o proyectos colaborativos. Hablemos
+                    y hagamos magia con el código.</p>
+                <div class="contact-item-red"><i class="fas fa-envelope"></i> miguelsirpaAlavi@devportafolio.com</div>
+                <div class="contact-item-red"><i class="fas fa-phone-alt"></i> +54 9 11 5890-2341</div>
+                <div class="contact-item-red"><i class="fas fa-map-pin"></i> La Paz, BO</div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                </div>
+            </div>
+            <div class="form-modern">
+                <form id="advancedForm">
+                    <input type="text" placeholder="Nombre completo" required>
+                    <input type="email" placeholder="Email profesional" required>
+                    <textarea rows="4" placeholder="Cuéntame sobre tu proyecto o propuesta..."></textarea>
+                    <button type="submit" class="btn-primary" style="width:100%; justify-content:center;"><i
+                            class="fas fa-paper-plane"></i> Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

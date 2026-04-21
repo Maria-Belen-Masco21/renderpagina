@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section id="proyectos" style="background: #fefbfb;">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-subtitle">Casos recientes</div>
+            <h2 class="section-title">Proyectos con <span style="color:#dc2626">impacto real</span></h2>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card-modern" data-aos="zoom-in" data-aos-delay="100">
+                <div class="project-img-modern"><i class="fas fa-brain"></i></div>
+                <div class="project-info-modern">
+                    <h3>NeuroTask AI</h3>
+                    <p>Plataforma de gestión de tareas con recomendaciones inteligentes usando algoritmos de
+                        priorización.</p>
+                    <div class="tech-stack"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+                    <a href="#" class="link-icon">Demo en vivo <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="project-card-modern" data-aos="zoom-in" data-aos-delay="200">
+                <div class="project-img-modern"><i class="fas fa-chart-line"></i></div>
+                <div class="project-info-modern">
+                    <h3>FinDash Analytics</h3>
+                    <p>Dashboard financiero interactivo con gráficos dinámicos y exportación de datos en tiempo real.
+                    </p>
+                    <div class="tech-stack"><span>Chart.js</span><span>Express</span><span>Tailwind</span></div>
+                    <a href="#" class="link-icon">Ver repositorio <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="project-card-modern" data-aos="zoom-in" data-aos-delay="300">
+                <div class="project-img-modern"><i class="fas fa-mobile-alt"></i></div>
+                <div class="project-info-modern">
+                    <h3>Eventify</h3>
+                    <p>Aplicación móvil responsive para gestión de eventos universitarios, con login y geolocalización.
+                    </p>
+                    <div class="tech-stack"><span>React Native</span><span>Firebase</span></div>
+                    <a href="#" class="link-icon">Más detalles <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+{% endblock %}

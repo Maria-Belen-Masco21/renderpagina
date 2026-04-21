@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Miguel SOFT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{url_for('static', filename = 'styles.css')}}">
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="#">M<span style="color:#ffd966">·</span>Sirpa</a></div>
+            <ul class="nav-links">
+                <li><a href="/inicio" class="active">Inicio</a></li>
+                <li><a href="/herramienta">Herramientas</a></li>
+                <li><a href="/proyectos">Proyectos</a></li>
+                <li><a href="/trayectoria">Sobre Mi</a></li>
+                <li><a href="/contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}
+
+        {% endblock %}
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Miguel Sirpa — Portafolio avanzado | Diseñado con <i class="fas fa-heart" style="color:#dc2626"></i> y
+            esencia roja/blanca</p>
+        <p style="font-size:0.75rem; margin-top:0.5rem;">Estudiante de 4to año · Siempre construyendo soluciones con
+            impacto</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 100 });
+        const sections = document.querySelectorAll("section");
+        const navLinks = document.querySelectorAll(".nav-links a");
+        window.addEventListener("scroll", () => {
+            let current = "";
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute("id");
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove("active");
+                if (link.getAttribute("href") === `#${current}`) {
+                    link.classList.add("active");
+                }
+            });
+
+            const navbar = document.querySelector(".navbar");
+            if (window.scrollY > 60) {
+                navbar.classList.add("scrolled");
+            } else {
+                navbar.classList.remove("scrolled");
+            }
+        });
+        const form = document.getElementById("advancedForm");
+        if (form) {
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+                alert("🚀 Mensaje enviado con éxito. ¡Gracias por contactarme, te responderé pronto!");
+                form.reset();
+            });
+        }
+    </script>
+</body>
+
+</html>
